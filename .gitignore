@@ -1,0 +1,16 @@
+dist/
+__pycache__/
+
+# never commit files from the phone or photos
+*.so
+*.dat
+*.img
+*.zip
+*.apk
+*.keystore
+*.jpg
+*.JPG
+*.dng
+*.raw10
+*.rawhdr
+*.xmp

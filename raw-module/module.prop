@@ -1,0 +1,6 @@
+id=xzp_raw
+name=XZ Premium RAW (experimental)
+version=0.6
+versionCode=6
+author=xperia-xz-premium-camera-mods
+description=Enables the dormant RAW path in the stock camera libraries (maple / maple_dsds). Disable the module if the camera fails.

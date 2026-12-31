@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro" formatted="false">100% is the stock setting, 0% is off. Affects JPEG only, RAW stays the same.</string>
+    <string name="apply">Apply</string>
+    <string name="open_camera">Open the camera</string>
+    <string name="no_camera">The Sony camera app was not found.</string>
+    <string name="reset" formatted="false">All to 100%</string>
+    <string name="reload">Read again</string>
+    <string name="reading">Reading the settings...</string>
+    <string name="damaged">A stock file in the module is damaged. Install the module again.</string>
+    <string name="need_module">The module XZ Premium JPEG tuning 0.2 or newer is needed.</string>
+    <string name="not_active">The module is not active. Enable it in Magisk and reboot the phone.</string>
+    <string name="no_root">No root access. Allow the app in Magisk &gt; Superuser and tap Read again.</string>
+    <string name="ready">Ready.</string>
+    <string name="unknown">An active file is not recognised. Choose values and tap Apply.</string>
+    <string name="applying">Writing and restarting the camera service...</string>
+    <string name="unavailable">The module is not available. Nothing was changed.</string>
+    <string name="write_failed">Writing failed. Nothing was changed.</string>
+    <string name="applied">Applied. Both cameras are available.</string>
+    <string name="undone">Writing failed. The previous values were restored.</string>
+    <string name="no_return">The values were written, but the cameras did not come back. Reboot the phone.</string>
+    <string name="rear">Rear camera</string>
+    <string name="front">Front camera</string>
+    <string name="sharpen">Sharpening</string>
+    <string name="noise_luma">Noise: brightness</string>
+    <string name="noise_chroma">Noise: colour</string>
+    <string name="noise_early">Noise: early filter</string>
+    <string name="no_data">%1$s: no data</string>
+    <string name="value">%1$s: %2$d%%</string>
+    <string name="value_now">%1$s: %2$d%% (now %3$d%%)</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro" formatted="false">100% е както при Sony, 0% е изключено. Важи само за JPEG, RAW не се променя.</string>
+    <string name="apply">Приложи</string>
+    <string name="open_camera">Отвори камерата</string>
+    <string name="no_camera">Камерата на Sony не е намерена.</string>
+    <string name="reset" formatted="false">Всичко на 100%</string>
+    <string name="reload">Прочети отново</string>
+    <string name="reading">Чета настройките...</string>
+    <string name="damaged">Файл на Sony в модула е повреден. Инсталирай модула отново.</string>
+    <string name="need_module">Нужен е модулът XZ Premium JPEG tuning 0.2 или по-нов.</string>
+    <string name="not_active">Модулът не е активен. Включи го в Magisk и рестартирай телефона.</string>
+    <string name="no_root">Няма root достъп. Разреши приложението в Magisk &gt; Superuser и натисни „Прочети отново“.</string>
+    <string name="ready">Готово за промяна.</string>
+    <string name="unknown">Някой от активните файлове е непознат. Избери стойности и натисни „Приложи“.</string>
+    <string name="applying">Записвам и рестартирам услугата на камерата...</string>
+    <string name="unavailable">Модулът не е достъпен. Нищо не е променено.</string>
+    <string name="write_failed">Записът не успя. Нищо не е променено.</string>
+    <string name="applied">Приложено. И двете камери са налични.</string>
+    <string name="undone">Записът не успя. Върнати са предишните стойности.</string>
+    <string name="no_return">Стойностите са записани, но камерите не се върнаха. Рестартирай телефона.</string>
+    <string name="rear">Задна камера</string>
+    <string name="front">Предна камера</string>
+    <string name="sharpen">Изостряне</string>
+    <string name="noise_luma">Шум: яркост</string>
+    <string name="noise_chroma">Шум: цвят</string>
+    <string name="noise_early">Шум: ранен филтър</string>
+    <string name="no_data">%1$s: няма данни</string>
+    <string name="value">%1$s: %2$d%%</string>
+    <string name="value_now">%1$s: %2$d%% (сега е %3$d%%)</string>
+</resources>
