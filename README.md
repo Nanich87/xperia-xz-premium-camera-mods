@@ -75,4 +75,4 @@ No clear gain in detail was seen at ISO 40. High ISO and the front camera have n
 
 ## More
 
-[How it works](docs/how-it-works.md). Tests: `tests/run.sh STOCK`, where `STOCK` holds copies of your phone's stock files (see the script). MIT licence, for the code in this repository only.
+[How it works](docs/how-it-works.md). Tests: `tests/run.sh STOCK`, where `STOCK` holds copies of your phone's stock files (see the script). Related: [RAW for the Xperia X](https://github.com/Nanich87/xperia-x-camera-mods). MIT licence, for the code in this repository only.
